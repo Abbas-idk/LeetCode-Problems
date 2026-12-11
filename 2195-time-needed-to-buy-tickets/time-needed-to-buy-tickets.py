@@ -10,5 +10,5 @@ class Solution:
             time += 1
             x = q.popleft() # remove from queue
             if tickets[x] > 0: # still need more tickets?
-                q.append(x)
+                q.append(x) # add at the end of queue again
         return time
